@@ -6,4 +6,4 @@
 | LLM | Draf `README.md` dan `data/README.md` | Mengisi tanggal unduh, tanggal evaluasi, CPU/RAM lokal, dan pembagian kerja nyata |
 
 Pembahasan, interpretasi keterbatasan, dan kesimpulan laporan ditulis sendiri.
-Semua angka di laporan dihasilkan ulang dari eksekusi *notebook*.
+Semua angka di laporan dihasilkan ulang dari eksekusi *notebook*. 
